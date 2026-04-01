@@ -16,7 +16,7 @@ class Child_Message_Sync {
         $response = wp_remote_get($url);
 
         if ( is_wp_error($response) ) {
-            return 'Message load failed';
+            return 'Message load faileds';
         }
 
         $body = wp_remote_retrieve_body($response);
